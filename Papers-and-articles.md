@@ -6,3 +6,4 @@
 
 ## Articles
 * [The Whys and Hows of Licensing Scientific Code](http://www.astrobetter.com/blog/2014/03/10/the-whys-and-hows-of-licensing-scientific-code/)
+* [Resources for Licensing Your Code](https://astrocompute.wordpress.com/2014/03/05/resources-for-licensing-your-code/)
