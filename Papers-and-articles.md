@@ -1,0 +1,8 @@
+## Papers
+* [Implementing Ideas for Improving Software Citation and Credit](http://adsabs.harvard.edu/abs/2016arXiv161106232T)
+* [Astrophysics Source Code Library: Here we grow again!](http://adsabs.harvard.edu/abs/2016arXiv161106219A)
+* [Improving Software Citation and Credit](http://adsabs.harvard.edu/abs/2015arXiv151207919A)
+* [Practices in source code sharing in astrophysics](http://adsabs.harvard.edu/abs/2013A%26C.....1...54S)
+
+## Articles
+* [The Whys and Hows of Licensing Scientific Code](http://www.astrobetter.com/blog/2014/03/10/the-whys-and-hows-of-licensing-scientific-code/)
