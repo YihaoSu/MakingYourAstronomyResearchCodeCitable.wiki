@@ -5,5 +5,8 @@
 * [Practices in source code sharing in astrophysics](http://adsabs.harvard.edu/abs/2013A%26C.....1...54S)
 
 ## Articles
+* [ASCL Annual Reports]()
+* [Licensing Astrophysics Codes session at AAS 225](https://astrocompute.wordpress.com/2015/01/27/licensing-astrophysics-codes-session-at-aas-225/)
 * [The Whys and Hows of Licensing Scientific Code](http://www.astrobetter.com/blog/2014/03/10/the-whys-and-hows-of-licensing-scientific-code/)
 * [Resources for Licensing Your Code](https://astrocompute.wordpress.com/2014/03/05/resources-for-licensing-your-code/)
+* [Just How Should We Cite Astronomy Software?](https://astrocompute.wordpress.com/2015/08/07/just-how-should-we-cite-astronomy-software/)
