@@ -8,5 +8,5 @@
 * [ASCL Annual Reports]()
 * [Licensing Astrophysics Codes session at AAS 225](http://ascl.net/wordpress/2015/01/19/licensing-astrophysics-codes-session-at-aas-225/)
 * [The Whys and Hows of Licensing Scientific Code](http://www.astrobetter.com/blog/2014/03/10/the-whys-and-hows-of-licensing-scientific-code/)
-* [Resources for Licensing Your Code](https://astrocompute.wordpress.com/2014/03/05/resources-for-licensing-your-code/)
+* [Licensing Your Code](http://ascl.net/wordpress/2014/02/06/licensing-your-code/)
 * [Just How Should We Cite Astronomy Software?](https://astrocompute.wordpress.com/2015/08/07/just-how-should-we-cite-astronomy-software/)
