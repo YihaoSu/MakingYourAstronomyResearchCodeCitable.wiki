@@ -10,3 +10,4 @@
 * [The Whys and Hows of Licensing Scientific Code](http://www.astrobetter.com/blog/2014/03/10/the-whys-and-hows-of-licensing-scientific-code/)
 * [Licensing Your Code](http://ascl.net/wordpress/2014/02/06/licensing-your-code/)
 * [Just How Should We Cite Astronomy Software?](https://astrocompute.wordpress.com/2015/08/07/just-how-should-we-cite-astronomy-software/)
+* [泛科學 - 學術文章裡的DOI到底能幹嘛？](http://pansci.asia/archives/69322)
